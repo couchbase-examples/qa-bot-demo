@@ -1,5 +1,5 @@
 beautifulsoup4==4.15.0
-langchain-classic==1.0.8
+langchain-classic==1.1.0
 langchain-couchbase==1.1.1
 langchain-community==0.4.2
 langchain-openai==1.8.0
